@@ -1,5 +1,5 @@
 {
-  "updated": "1 Oct 2026",
+  "updated": "3 Dec 2026",
   "levels": [
     {
       "id": "L1",
@@ -20,7 +20,8 @@
         "Creative Lead",
         "Ads Executor",
         "People Operations",
-        "Finance Assistant"
+        "Finance Assistant",
+        "Procurement Executive"
       ]
     },
     {
@@ -182,6 +183,20 @@
                 "level": "L3",
                 "reportsTo": "Head of Expansion",
                 "about": "Buys for the branches and sets up new sites once the tenancy is signed.",
+                "children": [
+                  {
+                    "id": "procexec",
+                    "role": "Procurement Executive",
+                    "holder": "Jane",
+                    "level": "L2",
+                    "reportsTo": "Procurement & Site Setup Lead",
+                    "about": "Buys for every country from HQ, so the lead can be on site for openings.",
+                    "duties": [
+                      "Buys equipment, branch consumables and apparel for all three countries, to the approved process and limits.",
+                      "Keeps the standing supplier orders and contracts."
+                    ]
+                  }
+                ],
                 "duties": [
                   "Buys equipment and supplies for all branches, to the approved process and limits.",
                   "Sets up new sites once the tenancy is signed: fit-out, procurement and setup to the Studio Setup Framework.",
@@ -307,7 +322,7 @@
                   {
                     "id": "fa",
                     "role": "Finance Assistant",
-                    "holder": "Jane",
+                    "holder": "Bianca",
                     "level": "L2",
                     "reportsTo": "Finance Manager",
                     "duties": [
