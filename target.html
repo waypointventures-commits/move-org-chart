@@ -472,29 +472,7 @@
     "about": "Every house reports to the COO. Approves seats inside a house within the agreed headcount and budget, sets the pay bands, and settles anything two heads of house cannot settle between them.",
     "duties": [
      "Owns the operating model: who owns what, and how work moves between houses.",
-     "Three seats report here directly besides the heads of house: the Business Analyst, Investor Relations, and the Enquiry and Events Operations Lead."
-    ]
-   },
-   {
-    "id": "ba",
-    "role": "Business Analyst",
-    "holder": "Open seat",
-    "house": "exec",
-    "layer": "extended",
-    "level": "L3",
-    "reportsTo": "COO",
-    "status": "trigger",
-    "today": null,
-    "career": "Fee reviewed each anniversary with a fixed yearly increment and no per-branch increment, because the load is set by the project count, not the branch count. Up: the first operations seat under the COO (Head of Operations or Chief of Staff) when the COO's direct seats and the cross-house work justify one. Across: Opening Project Lead in Expansion.",
-    "about": "Deferred on 11 November 2026 until the company reaches a scale that needs the seat. Until then each head of house owns the gaps in their own house, and the COO oversees across houses. When it is filled: a two-year contract for service with a four-month probation, holding at most two projects at a time. The analyst maps how a piece of work actually runs, measures it, names the gap, proposes the owner and the fix, writes it down, and checks later that it held. The analyst proposes; the head of house decides; the COO settles anything that crosses houses.",
-    "duties": [
-     "Project 1: the opening requisition and launch calendar as a working tool, with every stage gate and its owner, so each new location runs off the same calendar.",
-     "Project 2: the enquiry routing table, the monthly enquiry measures and the test run after each Captain change, held until the Enquiry and Events Operations Lead is in seat and handed over on that person's first day."
-    ],
-    "caretaker": "May hold a piece of work that has no owner for at most 60 days, with a named head of house taking it over on a date set on day one.",
-    "flows": [
-     "opening",
-     "enquiries"
+     "Two seats report here directly besides the heads of house: Investor Relations and the Client Experience Lead."
     ]
    },
    {
@@ -511,7 +489,7 @@
      "layer": "extended",
      "reportsTo": "Head of Expansion"
     },
-    "about": "Owns the investor relationship for the life of every branch: finding, qualifying, pitching and closing investors for each opening, then the reporting, studio tours, investor events and any change of stake afterwards. A seat under the COO rather than part of Expansion or Finance, because Expansion's job ends on opening day and Finance's job is the numbers and the controls. It becomes a house only when it has three permanent people and its own budget line. From Q2 or Q3 2027 Danish also holds Head of Expansion, so this seat becomes his second hat: one person, two seats, both reporting to the COO. That works because the Opening Project Lead carries the day-to-day of openings, and because Finance sizes and approves every capital need, so the person who raises the money never sets the number alone.",
+    "about": "Owns the investor relationship for the life of every branch: finding, qualifying, pitching and closing investors for each opening, then the reporting, studio tours, investor events and any change of stake afterwards. A seat under the COO rather than part of Expansion or Finance, because Expansion's job ends on opening day and Finance's job is the numbers and the controls. It becomes a house only when it has three permanent people and its own budget line. From Q2 or Q3 2027 Danish also holds Head of Expansion, so this seat becomes his second hat: one person, two seats, both reporting to the COO. That works because each Country Manager carries the day-to-day of the openings in their country as Opening Project Lead, and because Finance sizes and approves every capital need, so the person who raises the money never sets the number alone.",
     "duties": [
      "Accountable for the capital being in place by the date in Expansion's requisition.",
      "Takes the instrument, the entity and the controls from Finance before a raise, and the branch numbers from Finance on a fixed date each month afterwards.",
@@ -547,15 +525,18 @@
     "reportsTo": "COO",
     "status": "current",
     "today": {},
-    "about": "Runs the branches through the Country Managers and owns the client journey from enrolment to renewal. Appoints the Branch Manager for every new location and co-signs every new site with Expansion.",
+    "about": "Runs the branches through the Country Managers and owns the client journey from enrolment to renewal. Appoints the Branch Manager for every new location and co-signs every new site with Expansion. Each Country Manager is also the Opening Project Lead for the openings in their country.",
     "duties": [
-     "Holds the Thailand Country Manager seat until it is filled.",
-     "Country Managers own and answer new enquiries; the Enquiry and Events Operations Lead, under the COO, runs the routing and the response rule they work to."
+     "Holds the Thailand Country Manager seat until it is filled, and with it the Thailand openings.",
+     "Country Managers own and answer new enquiries; the Client Experience Lead, under the COO, sets the routing and the speed-of-reply rule they work to."
+    ],
+    "flows": [
+     "opening"
     ]
    },
    {
-    "id": "eeo",
-    "role": "Enquiry and Events Operations Lead",
+    "id": "cxl",
+    "role": "Client Experience Lead",
     "holder": "Open seat",
     "house": "exec",
     "layer": "extended",
@@ -563,14 +544,13 @@
     "reportsTo": "COO",
     "status": "new",
     "today": null,
-    "about": "One operations seat for the two things every house touches but nobody ran: enquiries and events. Enquiries means every inbound that reaches MOVE from outside, on any channel (chat, email, phone, social, walk-in, referral) and for any house, not only Chatwoot; events means every event in any house that needs logistics. It owns the system and the logistics; the content stays with whoever the enquiry or the event belongs to. It coordinates with every enquiry owner and every requesting house, routes and directs, and is measured on its own numbers: response rule met, routing accuracy, events delivered to brief. It does not answer enquiries, and it does not run an event's programme. A direct seat under the COO, because it serves every house and no single house owns it.",
-    "scale": "The seat plans; it does not host. Every event has a named on-the-day lead from the country team (the Country Manager's team, or Talent Acquisition's country person for a career day), who runs the run-sheet on site. The seat prepares each event remotely from the playbook, holds a checklist call with each on-the-day lead the day before, is on call during the event, and collects the report after. Three seminars in three countries on one weekend are three run-sheets and three on-the-day leads, not three flights. Where Management House and the country team cannot cover the day, the seat brings in an outside events or staffing company under the event's brief, costed and approved with it. The seat travels only for a first-of-its-kind event or a format it is still writing the playbook for. That is why the Country Manager directs country people on local matters: the country team has to own the day.",
-    "career": "Starts as a second role for a team member already at MOVE, on a one-year trial: the enquiry side on a fixed fee, each event coordinated as a project, gates at day 30, day 90, month six and month twelve. From there the seat can grow three ways. Up: Head of Client Experience, leading a response team and an events team, if a central response desk is created (a live possibility, not yet decided) and the volume justifies the teams (a house when it reaches three permanent people with a budget line). Split: enquiry operations and events become two seats when events run weekly in more than one country. Across: Business Analyst or Opening Project Lead.",
+    "about": "The first seat of a Client Experience Office, outside the seven houses and accountable to the COO, so that it can serve every house and check the studios fairly. Owns every enquiry that reaches MOVE outside the forms, on any channel and for any house: the route to a named owner, the rule for how fast the first reply comes, the answers Captain gives, and the monthly count. It does not answer enquiries itself, sell or run events: the country teams answer, each house owns its own leads and candidates, and events are branch-led.",
+    "career": "Hired for step 1, enquiries. Three later steps are each offered on a review with the COO and are not automatic. Step 2: the service standard, written with Management, which teaches it as practised today. Step 3: the service audit, an independent check on the studios through an outside mystery-shopping agency, client surveys and a review of complaints; the findings direct training and are not used against individuals. Step 4: the client life cycle, reviewed with Management. Up: head of the Client Experience Office, which becomes a house when it has a proven head, three seats and a running audit.",
     "duties": [
-     "Enquiries, for the whole company: every inbound channel (chat, the shared and branch email inboxes, phone, social, walk-in, referral) has a route to a named owner in the routing table; the response rule across every channel and the check that it is met, the automation and Captain content, the change log, and the monthly measures.",
-     "Events: the one calendar for the company; the playbook for setting an event up (venue, seating, AV, materials, run-sheet, roles on the day); registration through the standard form with the consent gate; the enquiry side of every event (registration link, routing and auto-replies in Chatwoot); coordination with the country team on the day; attendance and outcome reported afterwards.",
-     "How a request works: the house that wants the event brings the brief, the speakers and the content (Talent Acquisition for a career day, Marketing for a client seminar, Education for a coach workshop). This seat turns the brief into the date, the venue, the registration link, the Chatwoot set-up and the run-sheet, and hands back a report.",
-     "Writes what is needed; Technology & Data builds it. Splits into two seats when events run weekly in more than one country."
+     "Learns each house first: meets the representative of every house, Management first, to agree who receives each kind of enquiry and what the right answer is.",
+     "Enquiries, for the whole company: every channel (hotline, WhatsApp, social media, email, forms, walk-ins) has a route to a named owner in the routing table; the speed-of-reply rule and the check that it is met; the Captain answers, tested after each change with Technology & Data; the monthly numbers by channel, type and country.",
+     "Event enquiries: when a branch or a house runs an event, sets up how people enquire and register (the registration route with the consent gate, the automated replies, the hand-over of each person to the branch) and reports the counts afterwards. The branch plans, staffs and runs the event.",
+     "Writes what is needed; Technology & Data builds it."
     ],
     "flows": [
      "enquiries",
@@ -589,9 +569,13 @@
     "today": {},
     "about": "Senior-most Country Manager. Runs the Malaysian branches through the Branch Managers and owns conversion, renewal and branch performance there. Owns and answers new enquiries for Malaysia.",
     "duties": [
+     "Opening Project Lead for every opening in Malaysia: keeps the launch calendar and the stage gates, chases each owner, reports status weekly and escalates a slip to the Head of Expansion.",
      "Co-signs new sites in Malaysia with Expansion.",
      "Directs people on the ground from other houses on local matters.",
      "Raises replacement and growth headcount requests to Talent Acquisition."
+    ],
+    "flows": [
+     "opening"
     ]
    },
    {
@@ -604,7 +588,13 @@
     "reportsTo": "Head of Management",
     "status": "open",
     "today": {},
-    "about": "Runs the Singapore branches through the Branch Managers, and owns and answers new enquiries for Singapore. Danish holds the seat today and hands it to Shane in Q2 or Q3 2027, once Shane's Singapore pass is approved and Branch Managers are in place for the branches he leaves. Danish then moves to Head of Expansion."
+    "about": "Runs the Singapore branches through the Branch Managers, and owns and answers new enquiries for Singapore. Danish holds the seat today and hands it to Shane in Q2 or Q3 2027, once Shane's Singapore pass is approved and Branch Managers are in place for the branches he leaves. Danish then moves to Head of Expansion.",
+    "duties": [
+     "Opening Project Lead for every opening in Singapore: keeps the launch calendar and the stage gates, chases each owner, reports status weekly and escalates a slip to the Head of Expansion."
+    ],
+    "flows": [
+     "opening"
+    ]
    },
    {
     "id": "cm_th",
@@ -617,6 +607,12 @@
     "status": "open",
     "today": {},
     "about": "Runs the Thai branches through the Branch Managers once filled. David holds it until then and delegates the Thailand enquiry seat to Wiwit. Filling it is the trigger for every Thailand country specialist in other houses.",
+    "duties": [
+     "Opening Project Lead for every opening in Thailand, held by David until the seat is filled."
+    ],
+    "flows": [
+     "opening"
+    ],
     "trigger": "Target: in seat before the first 2027 opening in Thailand, with the Head of Education, Thailand appointed alongside. The search starts once the Singapore seat is settled."
    },
    {
@@ -663,44 +659,17 @@
     "today": {
      "reportsTo": "COO"
     },
-    "about": "Owns where and when MOVE opens next: the location strategy and the pipeline of sites and countries, the site decision with Management's co-sign, the opening budget, and the dated requisition for every opening (site, date, capital need, coaches by date). Decides go or no-go at each gate and hands the branch to Management on opening day. Accountable for opening on time. Day-to-day execution sits with Procurement & Site Setup and the Opening Project Lead; until that seat exists, the head also tracks every stage.",
+    "about": "Owns where and when MOVE opens next: the location strategy and the pipeline of sites and countries, the site decision with Management's co-sign, the opening budget, and the dated requisition for every opening (site, date, capital need, coaches by date). Decides go or no-go at each gate and hands the branch to Management on opening day. Accountable for opening on time. Day-to-day execution sits with Procurement & Site Setup, and with each Country Manager, who runs the openings in their country as Opening Project Lead.",
     "duties": [
      "Standing goal: studios opened per year, with the pipeline of sites behind it.",
-     "Line manager of Talent Acquisition, Procurement & Site Setup and the Opening Project Lead.",
+     "Line manager of Procurement & Site Setup. Raises the headcount for each opening to Talent Acquisition in People & Culture.",
      "Leads the investor pitch with Investor Relations alongside; does not own the Investor Relations seat.",
-     "Succession: Danish takes the seat in Q2 or Q3 2027, once he has handed Singapore to Shane. He keeps Investor Relations as a second hat, which is why the Opening Project Lead is created before the handover."
+     "Succession: Danish takes the seat in Q2 or Q3 2027, once he has handed Singapore to Shane. He keeps Investor Relations as a second hat, which works because the Country Managers carry the day-to-day of each opening."
     ],
     "flows": [
      "opening",
      "capital",
      "talent"
-    ]
-   },
-   {
-    "id": "ta",
-    "role": "Talent Acquisition Lead",
-    "holder": "Jonathan",
-    "house": "exp",
-    "layer": "extended",
-    "level": "L2",
-    "reportsTo": "Head of Expansion",
-    "status": "moved",
-    "today": {
-     "house": "pc",
-     "layer": "extended",
-     "reportsTo": "Head of People & Culture"
-    },
-    "about": "Works like a recruitment agency inside the company. Takes headcount requests from Expansion (new openings) and from Management (replacements and growth), finds candidates, and delivers them to the hiring gates. Its number is hires who pass the gates and sign, against the requests, by the date.",
-    "duties": [
-     "Sourcing: campaigns, ads, social media, career days and physical seminars, and partnerships with universities, sports clubs and fitness communities.",
-     "Country people, or coach-contractors hosting career talks, do the on-the-ground part in each country.",
-     "Refill: a hire who leaves inside probation is replaced without counting again.",
-     "Marketing supports the campaigns as a service.",
-     "Serves the sister company Tribuo on request under a service agreement, with MOVE's needs first."
-    ],
-    "flows": [
-     "talent",
-     "opening"
     ]
    },
    {
@@ -713,52 +682,22 @@
     "reportsTo": "Head of Expansion",
     "status": "current",
     "today": {},
-    "about": "Site scouting support, fit-out, procurement and setup for every opening, in every country, from HQ. Runs the tenancy process for each site: negotiates the terms with the landlord, puts the commitment to Finance for its check under the Approval Limits Policy, and arranges the signature by the entity's authorised signatory, who is a director. The appointed Branch Manager walks the unit and never signs. Two seats can grow under it: a Procurement Executive at HQ, who buys for all three countries, and Country Setup people on the ground once a country has openings dated. The lead then runs site setup and keeps procurement under one roof.",
+    "about": "Site scouting support, fit-out, procurement and setup for every opening, in every country, from HQ. Runs the tenancy process for each site: negotiates the terms with the landlord, puts the commitment to Finance for its check under the Approval Limits Policy, and arranges the signature by the entity's authorised signatory, who is a director. The appointed Branch Manager walks the unit and never signs. The Procurement Executive (Jane) buys for all three countries from HQ under it, and Country Setup people are added on the ground once a country has openings dated. The lead runs site setup and keeps procurement under one roof.",
     "flows": [
      "opening"
     ]
-   },
-   {
-    "id": "opl",
-    "role": "Opening Project Lead",
-    "holder": "Open seat",
-    "house": "exp",
-    "layer": "extended",
-    "level": "L3",
-    "reportsTo": "Head of Expansion",
-    "status": "trigger",
-    "today": null,
-    "about": "The one person with visibility of every opening at every stage. Keeps the launch calendar and the stage gates for each location: site confirmed and co-signed by Management, capital approved by Finance and raised, tenancy signed, procurement and fit-out on schedule, Branch Manager appointed, Edu-trainer and founding coaches delivered, licences in hand, opening date held. Chases each owner, reports status weekly, and escalates a slip to the Head of Expansion. Coordinates; decides nothing. Pre-launch sales sit with Management through the appointed Branch Manager. Until this seat exists, the Head of Expansion holds this visibility.",
-    "trigger": "More than one opening running at a time, and in any case before Danish takes Head of Expansion in Q2 or Q3 2027, so that Expansion and Investor Relations fit in one person's week.",
-    "flows": [
-     "opening"
-    ]
-   },
-   {
-    "id": "ta_c",
-    "role": "Country Talent Acquisition",
-    "holder": "Per country, when needed",
-    "house": "exp",
-    "layer": "country",
-    "level": "L2",
-    "reportsTo": "Talent Acquisition Lead",
-    "status": "trigger",
-    "today": null,
-    "about": "The person on the ground who runs career sharing and physical seminars in a country and feeds its candidate pool. Reports to the Talent Acquisition Lead; the Country Manager directs them on local matters.",
-    "trigger": "Openings dated in that country within the next two quarters, or language makes sourcing from HQ ineffective (Thailand). Until then, coach-contractors hosting career talks are the on-the-ground layer."
    },
    {
     "id": "proc",
     "role": "Procurement Executive",
-    "holder": "Open seat, when needed",
+    "holder": "Jane",
     "house": "exp",
     "layer": "extended",
     "level": "L2",
     "reportsTo": "Procurement & Site Setup Lead",
-    "status": "trigger",
-    "today": null,
-    "about": "Buys for every country from HQ: fit-out packages, equipment, branch consumables, apparel and the standing supplier contracts, so the lead can be on site for openings. Central because buying for all three countries together is what gets the price; a country only needs someone to receive goods and manage local contractors, which is the Country Setup seat.",
-    "trigger": "Procurement runs continuously outside openings (standing orders for twelve or more branches), or two openings run at once and the lead is on site for one of them."
+    "status": "current",
+    "today": {},
+    "about": "Buys for every country from HQ: fit-out packages, equipment, branch consumables, apparel and the standing supplier contracts, so the lead can be on site for openings. Central because buying for all three countries together is what gets the price; a country only needs someone to receive goods and manage local contractors, which is the Country Setup seat."
    },
    {
     "id": "setup_c",
@@ -873,7 +812,7 @@
     "reportsTo": "COO",
     "status": "current",
     "today": {},
-    "about": "Sizes and approves the capital for every opening under the Approval Limits Policy; incorporates, receives funds, issues shares and keeps the investor register. Gives Investor Relations the instrument, the entity, the controls and the monthly numbers. Runs payroll in all three countries from the contract and role-change record People Operations keeps. Checks every tenancy commitment before a director signs. Finance stays one function with one ledger and one set of controls; the country layer is a Finance Executive per country for the local books, statutory filings and audit, added by trigger, with an outsourced local firm doing that work until then.",
+    "about": "Sizes and approves the capital for every opening under the Approval Limits Policy; incorporates, receives funds, issues shares and keeps the investor register. Gives Investor Relations the instrument, the entity, the controls and the monthly numbers. Runs payroll in all three countries from the contract and role-change record People Operations keeps. Checks every tenancy commitment before a director signs. Finance stays one function with one ledger and one set of controls, run from HQ; there is no Finance country seat, and an outsourced local firm does each country's statutory filings and audit under the Finance Manager.",
     "flows": [
      "capital",
      "opening"
@@ -889,45 +828,19 @@
     "reportsTo": "Head of Finance",
     "status": "current",
     "today": {},
-    "about": "Runs the books for every entity from HQ: month-end close, management accounts, the investor numbers on the fixed date, receivables and payables. Line manager of the Finance Assistant and of any country Finance Executive."
+    "about": "Runs the books for every entity from HQ: month-end close, management accounts, the investor numbers on the fixed date, receivables and payables. Line manager of the Finance Assistant, and directs the outsourced local firms that do each country's statutory work."
    },
    {
     "id": "fa",
     "role": "Finance Assistant",
-    "holder": "Jane",
+    "holder": "Bianca",
     "house": "fin",
     "layer": "extended",
     "level": "L2",
     "reportsTo": "Finance Manager",
     "status": "current",
     "today": {},
-    "about": "Records transactions for every entity from HQ. Stays central: one ledger and one set of controls for the group. The country layer, when it comes, is a Finance Executive in that country, not a split of this seat."
-   },
-   {
-    "id": "fin_sg",
-    "role": "Finance Executive, Singapore",
-    "holder": "Open seat, when needed",
-    "house": "fin",
-    "layer": "country",
-    "level": "L2",
-    "reportsTo": "Finance Manager",
-    "status": "trigger",
-    "today": null,
-    "about": "The Singapore company's own books on the ground: local bank, GST and corporate tax filings, the statutory audit, supplier payments and branch cash. Works to the group's ledger and controls; payroll and the investor register stay central. Until the seat exists, an outsourced Singapore accounting firm does the statutory work under the Finance Manager.",
-    "trigger": "The Singapore company employs staff and runs three or more branches, or the statutory work outgrows what the outsourced firm handles. Expected during the 2027 openings."
-   },
-   {
-    "id": "fin_th",
-    "role": "Finance Executive, Thailand",
-    "holder": "Open seat, when needed",
-    "house": "fin",
-    "layer": "country",
-    "level": "L2",
-    "reportsTo": "Finance Manager",
-    "status": "trigger",
-    "today": null,
-    "about": "The Thai entity's own books on the ground: local bank, VAT and tax filings, the statutory audit, supplier payments and branch cash, in Thai. Works to the group's ledger and controls.",
-    "trigger": "A Country Manager Thailand in seat and three or more Thai branches, or the statutory work outgrows the outsourced firm."
+    "about": "Records transactions for every entity from HQ. Stays central: one ledger and one set of controls for the group. Each country's statutory work goes to an outsourced local firm, not to a country seat."
    },
    {
     "id": "hpc",
@@ -939,9 +852,10 @@
     "reportsTo": "COO",
     "status": "current",
     "today": {},
-    "about": "Global HR: people and development, the leadership programme, MoveU, the pay band table, and the retention target. Sets the targets, approves the strategy and makes the key decisions; the HR Manager runs the employee lifecycle.",
+    "about": "Global HR: people and development, recruitment through Talent Acquisition, the leadership programme, MoveU, the pay band table, and the retention target. Sets the targets, approves the strategy and makes the key decisions; the HR Manager runs the employee lifecycle.",
     "duties": [
      "Keeps the six-month retention measure.",
+     "Line manager of the Talent Acquisition Lead.",
      "Pre-qualification of every candidate stays in this house."
     ],
     "flows": [
@@ -959,14 +873,14 @@
     "reportsTo": "Head of People & Culture",
     "status": "trigger",
     "today": null,
-    "about": "Pending discussion with People & Culture since 11 November 2026: the Head of People & Culture decides whether the work needs this seat. If it is filled, the seat owns every contract MOVE issues and the lifecycle behind it across all three countries: contracts, onboarding, probation, statutory compliance, passes, exits, policies. MOVE engages most of its people on contracts for service, so the seat keeps those contracts enforceable as contracts for service against each country's employment rules, and runs the employment agreements MOVE does hold. Business owner of the Talent module. The difference from People Operations: the HR Manager owns the process and the compliance across countries; People Operations does the work in a country.",
+    "about": "Pending discussion with People & Culture since 11 November 2026: the Head of People & Culture decides whether the work needs this seat. If it is filled, the seat owns every contract MOVE issues and the lifecycle behind it across all three countries: contracts, onboarding, probation, statutory compliance, passes, exits, policies. MOVE engages most of its people on contracts for service, so the seat keeps those contracts enforceable as contracts for service against each country's employment rules, and runs the employment agreements MOVE does hold. Business owner of the Talent module. The difference from People Operations: the HR Manager owns the process and the compliance across countries; People Operations does the work for all three countries.",
     "duties": [
      "Payroll stays with Finance. People Operations owns the record of who is on which contract, at what rate, from what date, with every role change as a dated entry approved before it reaches payroll; Finance computes, pays and remits from that record. The person who changes a rate is never the person who pays it.",
      "Pre-qualification of candidates sits here.",
-     "Covers Singapore employment set-up until a Singapore seat exists; Singapore payroll runs through Finance or its local provider.",
+     "Covers Singapore employment set-up; Singapore payroll runs through Finance or its local provider.",
      "Line manager of People Operations."
     ],
-    "career": "Within the term the seat grows a team: the country People Operations seats report to it, so by the end of 2027 it runs people operations in three countries. Up: Head of People & Culture by succession, or Head of People Operations if the function splits into development and operations once the country seats exist. Across: a Country Manager seat for a new country.",
+    "career": "Up: Head of People & Culture by succession, or Head of People Operations if the function splits into development and operations. Across: a Country Manager seat for a new country.",
     "flows": [
      "hr",
      "talent"
@@ -975,7 +889,7 @@
    {
     "id": "po_all",
     "role": "People Operations",
-    "holder": "Gina; all three countries today",
+    "holder": "Gina, all three countries",
     "house": "pc",
     "layer": "extended",
     "level": "L2",
@@ -986,33 +900,43 @@
      "layer": "extended",
      "reportsTo": "Head of People & Culture"
     },
-    "about": "Contracts, renewals, terminations and the post-recruitment admin for all three countries, run from Thailand, where Gina is based. Owns the contract and role-change record that Finance's payroll reads; does not run payroll. One seat serving three countries, so HQ Extended for now. When the country layer forms, Gina is the Thailand seat and Malaysia and Singapore get their own."
+    "about": "Contracts, renewals, terminations and the post-recruitment admin for all three countries, run from Thailand, where Gina is based. Owns the contract and role-change record that Finance's payroll reads; does not run payroll. One seat serving three countries from HQ Extended. There are no country People Operations seats."
    },
    {
-    "id": "po_sg",
-    "role": "People Operations, Singapore",
-    "holder": "Open seat, when needed",
+    "id": "ta",
+    "role": "Talent Acquisition Lead",
+    "holder": "Jonathan",
+    "house": "pc",
+    "layer": "extended",
+    "level": "L2",
+    "reportsTo": "Head of People & Culture",
+    "status": "current",
+    "today": {},
+    "about": "Works like a recruitment agency inside the company. Takes headcount requests from Expansion (new openings) and from Management (replacements and growth), finds candidates, and delivers them to the hiring gates. Its number is hires who pass the gates and sign, against the requests, by the date.",
+    "duties": [
+     "Sourcing: campaigns, ads, social media, career days and physical seminars, and partnerships with universities, sports clubs and fitness communities.",
+     "Country people, or coach-contractors hosting career talks, do the on-the-ground part in each country.",
+     "Refill: a hire who leaves inside probation is replaced without counting again.",
+     "Marketing supports the campaigns as a service.",
+     "Serves the sister company Tribuo on request under a service agreement, with MOVE's needs first."
+    ],
+    "flows": [
+     "talent",
+     "opening"
+    ]
+   },
+   {
+    "id": "ta_c",
+    "role": "Country Talent Acquisition",
+    "holder": "Per country, when needed",
     "house": "pc",
     "layer": "country",
     "level": "L2",
-    "reportsTo": "HR Manager",
+    "reportsTo": "Talent Acquisition Lead",
     "status": "trigger",
     "today": null,
-    "about": "Singapore employment, passes, CPF and payroll inputs on the ground; the Country Manager's HR partner.",
-    "trigger": "The Singapore company employs staff (from January 2027) and the Singapore opening plan stands. Until then the HR Manager covers it with an outsourced payroll provider and Gina does the admin."
-   },
-   {
-    "id": "po_my",
-    "role": "People Operations, Malaysia",
-    "holder": "Open seat, when needed",
-    "house": "pc",
-    "layer": "country",
-    "level": "L2",
-    "reportsTo": "HR Manager",
-    "status": "trigger",
-    "today": null,
-    "about": "Malaysian contracts, statutory filings and branch admin on the ground, once the volume outgrows what Gina covers from Thailand.",
-    "trigger": "HQ headcount and Malaysian branch volume outgrow one person covering three countries. Gina then becomes the Thailand seat."
+    "about": "The person on the ground who runs career sharing and physical seminars in a country and feeds its candidate pool. Reports to the Talent Acquisition Lead; the Country Manager directs them on local matters.",
+    "trigger": "Openings dated in that country within the next two quarters, or language makes sourcing from HQ ineffective (Thailand). Until then, coach-contractors hosting career talks are the on-the-ground layer."
    },
    {
     "id": "ec",
@@ -1129,8 +1053,8 @@
       "Runs the tenancy: negotiates the terms, Finance checks the commitment, a director signs for the entity. Then fit-out and procurement to the launch calendar. The Branch Manager never signs."
      ],
      [
-      "Opening Project Lead",
-      "Keeps the calendar and the stage gates, chases every owner, reports status weekly, escalates slips to the Head of Expansion. Until the seat exists, the Head of Expansion does this."
+      "Country Manager, as Opening Project Lead",
+      "Keeps the calendar and the stage gates for each opening in their country, chases every owner, reports status weekly and escalates slips to the Head of Expansion."
      ],
      [
       "Management",
@@ -1183,7 +1107,7 @@
     "id": "talent",
     "name": "Hiring coaches",
     "title": "Hiring coaches: Talent Acquisition works like an agency",
-    "why": "Talent Acquisition sits under Expansion, its largest customer, and is measured like an agency: hires who pass the gates and sign, against requests, by date. The gates stay where they are, so the quality of a hire keeps its owners.",
+    "why": "Talent Acquisition sits in People & Culture and works like a recruitment agency inside the company, for Expansion and Management alike. It is measured like an agency: hires who pass the gates and sign, against requests, by date. The gates stay where they are, so the quality of a hire keeps its owners.",
     "steps": [
      [
       "Expansion or Management",
@@ -1223,9 +1147,9 @@
    },
    {
     "id": "hr",
-    "name": "HR in three tiers",
-    "title": "People & Culture: global, HQ Extended, country",
-    "why": "The HR lifecycle gets one owner at HQ Extended, the HR Manager, with People Operations doing the work in each country.",
+    "name": "People & Culture",
+    "title": "People & Culture: from candidate to contract, run from HQ",
+    "why": "People & Culture runs the whole people side from HQ: Talent Acquisition finds the candidates, the HR Manager owns the lifecycle, and People Operations does the work for all three countries. There are no country People Operations seats.",
     "steps": [
      [
       "Head of People & Culture (Jamie)",
@@ -1236,22 +1160,18 @@
       "HQ Extended: every contract MOVE issues and the lifecycle behind it, contracts for service kept enforceable against each country's employment rules, statutory compliance in all three countries, passes, policies, business owner of the Talent module."
      ],
      [
+      "Talent Acquisition Lead (Jonathan)",
+      "HQ Extended: finds candidates against every headcount request, up to the signed offer (see Hiring coaches)."
+     ],
+     [
       "People Operations (Gina)",
-      "HQ Extended today: contracts, renewals, terminations and admin for all three countries, run from Thailand, under the HR Manager. The Thailand seat when the country layer forms."
-     ],
-     [
-      "People Operations, Singapore (when needed)",
-      "Country: employment, passes, CPF and payroll inputs once the Singapore company employs staff; outsourced payroll under the HR Manager until then."
-     ],
-     [
-      "People Operations, Malaysia (when needed)",
-      "Country: once HQ headcount and Malaysian branch volume outgrow one person covering three countries."
+      "HQ Extended: contracts, renewals, terminations and admin for all three countries, run from Thailand, under the HR Manager. Singapore payroll inputs go through Finance or its local provider."
      ]
     ],
     "rules": [
-     "The HR Manager owns the process and the compliance; People Operations does the work in a country. Country People Operations report to the HR Manager; the Country Manager is their customer.",
+     "The HR Manager owns the process and the compliance; People Operations does the work for all three countries. People Operations reports to the HR Manager; the Country Managers are its customers.",
      "Payroll stays with Finance, run centrally for all three countries from the contract and role-change record People Operations keeps. Every role change is a dated, approved entry before it reaches payroll. Finance does not split by country for this; local statutory filing goes through Finance or its local provider.",
-     "Talent Acquisition sits in Expansion; People & Culture keeps pre-qualification and everything after the signed offer."
+     "Talent Acquisition runs up to the signed offer; pre-qualification and everything after the signed offer sit with the HR Manager, in the same house."
     ]
    },
    {
@@ -1261,8 +1181,8 @@
     "why": "Enquiries arrive on WhatsApp, Instagram, Facebook and LINE into Chatwoot, where Captain answers first and hands over to a person when needed. Many houses own an enquiry type. One seat owns the system and the routing; each owner keeps the correctness of their own replies; Technology keeps the platform.",
     "steps": [
      [
-      "Enquiry and Events Operations Lead",
-      "Keeps the routing table (which enquiry type goes to which owner), the response rule across every inbox and the check that it is met, the automation and Captain content, the change log and the monthly measures. Every change to Captain goes through this seat."
+      "Client Experience Lead",
+      "Keeps the routing table (which enquiry type goes to which owner, on every channel), the speed-of-reply rule and the check that it is met, the Captain answers, the change log and the monthly numbers. Every change to Captain goes through this seat."
      ],
      [
       "Country Managers",
@@ -1282,42 +1202,41 @@
      ],
      [
       "Technology & Data (Elvis)",
-      "Platform owner. Builds and applies what the operations lead specifies through the change request form; owners never go to Technology direct."
+      "Platform owner. Builds and applies what the Client Experience Lead specifies through the change request form; owners never go to Technology direct."
      ]
     ],
     "rules": [
-     "Owners own the correctness of their type; the operations lead owns routing, attendance and automation; the COO decides only when two heads cannot settle it.",
+     "Owners own the correctness of their type; the Client Experience Lead owns routing, the speed-of-reply rule and automation; the COO decides only when two heads cannot settle it.",
      "Every change arrives through the Captain change request form and is logged."
     ]
    },
    {
     "id": "events",
     "name": "Events and seminars",
-    "title": "Events: the house that wants it owns the content, one seat runs the mechanics",
-    "why": "A seminar, a career day, an open day or a coach workshop each belongs to the house whose purpose it serves. One operations seat runs the mechanics for all of them, and the country team executes on the day.",
+    "title": "Events: branch-led, with one registration route",
+    "why": "Events are branch-led: the branch, or the house whose purpose the event serves, plans, staffs and runs it. The Client Experience Lead sets up how people enquire and register, so every participant is recorded, answered and handed to a named owner.",
     "steps": [
      [
-      "Requesting house",
-      "Brings the brief: purpose, audience, date wanted, speakers, content, and what a good outcome looks like. Lead-generating events: Marketing. Client and community events: Management through the Country Manager. Career days: Talent Acquisition. Coach education: Education. Investor meets and open days: Investor Relations. Press: Marketing, with the CEO as spokesperson."
+      "Branch or requesting house",
+      "Plans and runs the event: purpose, audience, date, venue, speakers, content and the people on the day. Client and community events: the branch, through the Country Manager. Lead-generating events: Marketing. Career days: Talent Acquisition. Coach education: Education. Investor meets and open days: Investor Relations. Press: Marketing, with the CEO as spokesperson."
      ],
      [
-      "Enquiry and Events Operations Lead",
-      "Turns the brief into the plan: date on the one calendar, venue, seating, AV and materials from the playbook, the registration link with the consent gate, the Chatwoot set-up for the event's enquiries, the run-sheet and roles on the day. Reports attendance and outcome afterwards."
+      "Client Experience Lead",
+      "Sets up the enquiry and registration route: the registration link with the consent gate, the automated replies, and the hand-over of each registered person to the branch. Technology & Data builds any new automation."
      ],
      [
-      "On-the-day lead",
-      "A named person from the country team runs the run-sheet on site: the Country Manager's team for client and community events, Talent Acquisition's country person for a career day, the Edu-trainer for a coach workshop. The operations seat briefs them the day before and is on call during the event."
+      "Branch",
+      "Answers and follows up each registered person as a new enquiry."
      ],
      [
       "Afterwards",
-      "The on-the-day lead sends attendance and notes; the operations seat reports attendance and outcome to the requesting house within three days."
+      "The Client Experience Lead reports the counts to the branch or house: enquiries, registrations and consultations booked."
      ]
     ],
     "rules": [
-     "The registration form is the gate for every event: it carries the consent clauses, so HQ does not need to know in advance and nobody is photographed or posted without consent.",
-     "The operations seat plans; the country team hosts. Three events in three countries on one weekend are three run-sheets and three on-the-day leads, not three flights.",
-     "The operations seat is measured on the mechanics (date, budget, registration, report); the requesting house is measured on the outcome (leads, hires, certified coaches).",
-     "At today's volume the events operations owner is the same seat as the enquiry one; it splits when events run weekly in more than one country."
+     "The registration form is the gate for every event: it carries the consent clauses, so nobody is photographed or posted without consent.",
+     "The branch or house running the event is measured on its outcome (clients, leads, hires, certified coaches); the Client Experience Lead on the registration route and the counts.",
+     "The Client Experience Lead sets up the route and counts; it does not plan, staff or host events."
     ]
    }
   ];
@@ -1332,10 +1251,6 @@
     "Every capability has one named owner and every hand-off on this page is written and followed.",
     "Heads of house in seat and a successor named for each."
    ],
-   "ba": [
-    "Each project delivered on its date with a named owner who has taken it over, and the fix still holding three months later.",
-    "Nothing held under the caretaker rule for more than 60 days."
-   ],
    "ir": [
     "Capital raised per year against the opening plan, at the terms Finance set.",
     "Investor retention: every investor reported to on the fixed date each month, no investor lost to a service failure, and repeat investment from existing investors.",
@@ -1349,13 +1264,14 @@
     "Revenue, client retention and profit per branch across all countries, against plan.",
     "Active coaches per branch and their typical income.",
     "Conversion and renewal across all countries.",
-    "Every new location handed over on opening day with a manager and a founding team in place."
+    "Every new location handed over on opening day with a manager and a founding team in place.",
+    "Openings on their date in every country, with the Country Managers as Opening Project Leads: every gate reported weekly and every slip escalated before it moves the opening date."
    ],
-   "eeo": [
-    "Response rule met: the share of enquiries answered within the rule, across every inbox and country.",
-    "Routing accuracy: the share of enquiries that reach the right owner first time; Captain's handled share rising without complaints rising.",
-    "Events delivered to brief: on the date, within budget, every participant registered through the gate, report within three days.",
-    "Cost per enquiry handled and cost per event, falling as the playbooks mature."
+   "cxl": [
+    "Speed-of-reply rule met on every channel and in every country.",
+    "Routing accuracy: the share of enquiries that reach the right person first time, rising.",
+    "Every enquiry counted by channel, type and country from month one, and the numbers published monthly.",
+    "Every person who registers for a branch event recorded, answered and handed to a named owner."
    ],
    "cm_my": [
     "Revenue, client retention and profit of the Malaysian branches against plan.",
@@ -1386,23 +1302,10 @@
     "Each new site reaching its first-year revenue and payback targets.",
     "A pipeline of sites and countries at least two openings ahead."
    ],
-   "ta": [
-    "Hires who passed the gates and signed, against each headcount request, by its date.",
-    "Time to hire and cost per hire, by country.",
-    "Refills delivered within the agreed time when a hire leaves inside probation."
-   ],
    "setup": [
     "Each site ready on the launch calendar date and within the opening budget.",
     "Fit-out cost per site and procurement savings against budget.",
     "Tenancy signed by the calendar date."
-   ],
-   "opl": [
-    "Openings on their date.",
-    "No surprise slips: every gate reported weekly and every slip escalated before it moves the opening date."
-   ],
-   "ta_c": [
-    "Gate-passed, signed hires for that country, by the request date.",
-    "Candidate pool in that country ahead of the next opening."
    ],
    "proc": [
     "Every order delivered on the date the calendar or the branch needs it, at or below the agreed price; supplier contracts renewed before expiry."
@@ -1451,12 +1354,6 @@
    "fa": [
     "Transactions recorded completely and on time."
    ],
-   "fin_sg": [
-    "The Singapore company's filings, audit and payments on time, with no findings; its books reconciled to the group ledger each month."
-   ],
-   "fin_th": [
-    "The Thai entity's filings, audit and payments on time, with no findings; its books reconciled to the group ledger each month."
-   ],
    "hpc": [
     "Annual coach retention against the target, and hires still in place at six months.",
     "Leaders tiered up per the Growth Map each quarter, with a successor named for every head of house.",
@@ -1470,11 +1367,14 @@
    "po_all": [
     "Contracts issued within the agreed days of a signed offer; renewals done before expiry; record updated the same day as any change."
    ],
-   "po_sg": [
-    "The same, for Singapore."
+   "ta": [
+    "Hires who passed the gates and signed, against each headcount request, by its date.",
+    "Time to hire and cost per hire, by country.",
+    "Refills delivered within the agreed time when a hire leaves inside probation."
    ],
-   "po_my": [
-    "The same, for Malaysia."
+   "ta_c": [
+    "Gate-passed, signed hires for that country, by the request date.",
+    "Candidate pool in that country ahead of the next opening."
    ],
    "ec": [
     "Coaching quality across branches, as the proficiency test, client results and client feedback show it.",
@@ -1516,21 +1416,21 @@
    ],
    [
     "A new enquiry",
-    "Enquiry and Events Operations: answered within the response rule and routed to the right owner.",
+    "Client Experience: answered within the speed-of-reply rule and routed to the right owner.",
     "Country Manager: converted to a consultation and a client.",
-    "The operations seat owns speed and routing; the Country Manager owns the answer and the outcome. Neither can meet its number by taking the other's."
+    "The Client Experience Lead owns speed and routing; the Country Manager owns the answer and the outcome. Neither can meet its number by taking the other's."
    ],
    [
     "An event",
-    "Enquiry and Events Operations: delivered to brief, on the date, registered through the gate, reported within three days.",
-    "The requesting house: the outcome the event was for (leads for Marketing, hires for Talent Acquisition, certified coaches for Education).",
-    "The operations seat is measured on the mechanics, never on the outcome, so a well-run event with a weak programme shows up where it belongs."
+    "The branch or house running it: the outcome the event was for (clients, leads, hires, certified coaches).",
+    "Client Experience: every participant registered through the gate, answered and handed to a named owner, with the counts reported.",
+    "The Client Experience Lead is measured on the route and the counts, never on the outcome, so a weak programme shows up with the branch or house that ran it."
    ],
    [
     "A lead",
     "Marketing: qualified leads per country at the agreed cost.",
     "Country Manager: leads converted.",
-    "Marketing is measured to the hand-over point, Management from it. The response rule is the operations seat's, so a slow reply does not count against Marketing."
+    "Marketing is measured to the hand-over point, Management from it. The speed-of-reply rule is the Client Experience Lead's, so a slow reply does not count against Marketing."
    ],
    [
     "Payroll",
@@ -1571,8 +1471,12 @@
     "Management's or Expansion's request to Talent Acquisition: branch, role, how many, by when."
    ],
    [
-    "On-the-day lead",
-    "The named person from the country team who runs an event on site from the run-sheet the operations seat prepared."
+    "Opening Project Lead",
+    "A role, not a seat: each Country Manager keeps the launch calendar and the stage gates for the openings in their country, and reports to the Head of Expansion on them."
+   ],
+   [
+    "Client Experience Office",
+    "A central office outside the seven houses, accountable to the COO, that owns how enquiries are routed and counted. The Client Experience Lead is its first seat."
    ],
    [
     "Owns the number",
@@ -1778,7 +1682,7 @@
     if (key in REPORTS_TO_ID) return REPORTS_TO_ID[key];
     const byRole = SEATS.find(s => s.role === key); return byRole ? byRole.id : 'coo';
   }
-  const OC_HATS = { et: 'branch matters: the Branch Manager', bm: 'one per branch, under their Country Manager; shown under Malaysia', hoe_sg: 'line to be confirmed', hoe_my: 'second hat beside the Council', cm_sg: 'four to six openings planned in 2027', agencies: 'bought, not hired', fa: 'stays central; country books via a Finance Executive', proc: 'buys for all three countries', hoe: 'CJ continues as a company director', ir: 'second hat for Danish from Q2 or Q3 2027' };
+  const OC_HATS = { et: 'branch matters: the Branch Manager', bm: 'one per branch, under their Country Manager; shown under Malaysia', hoe_sg: 'line to be confirmed', hoe_my: 'second hat beside the Council', cm_my: 'also Opening Project Lead', cm_sg: 'also Opening Project Lead; four to six openings planned in 2027', cm_th: 'also Opening Project Lead', agencies: 'bought, not hired', fa: 'stays central; country books via local firms', proc: 'buys for all three countries', hoe: 'CJ continues as a company director', ir: 'second hat for Danish from Q2 or Q3 2027' };
   let ocZoom = 1;
   function renderOrgChart() {
     const oc = document.getElementById('oc'); if (!oc) return;
@@ -1856,7 +1760,7 @@
     let b = `<h2>${f.title}</h2><p class="why">${f.why}</p>`;
     if (f.layers) {
       b += '<div class="layers">' + LAYERS.map(l => {
-        const ex = { global: 'CEO, COO, the seven heads of house.', extended: 'Business Analyst, Investor Relations, HR Manager, People Operations (all countries today), Talent Acquisition Lead, Procurement & Site Setup, Opening Project Lead, Product Engineers, the Marketing seats, Finance Manager, Enquiry and Events Operations.', country: 'Country Managers (the line in Management), country Heads of Education (Malaysia, Singapore, Thailand), and when needed: People Operations, Finance Executive, Talent Acquisition, Setup and Investor Relations per country, plus local agencies.', branch: 'Branch Managers (Branch Pioneer is a status one of them carries), Trainers, Edu-trainers.' }[l.id];
+        const ex = { global: 'CEO, COO, the seven heads of house.', extended: 'Investor Relations, Client Experience Lead, HR Manager, People Operations (all three countries), Talent Acquisition Lead, Procurement & Site Setup, Procurement Executive, Product Engineers, the Marketing seats, Finance Manager, Finance Assistant.', country: 'Country Managers (the line in Management), country Heads of Education (Malaysia, Singapore, Thailand), and when needed: Talent Acquisition, Setup and Investor Relations per country, plus local agencies. Country Managers are also the Opening Project Leads.', branch: 'Branch Managers (Branch Pioneer is a status one of them carries), Trainers, Edu-trainers.' }[l.id];
         return `<div class="lc"><b>${l.name}</b><small>${l.sub}</small><p>${ex}</p></div>`;
       }).join('') + '</div>';
     }
@@ -1980,9 +1884,9 @@
   if (TEAM) {
     document.querySelectorAll('[data-internal]').forEach(el => { el.hidden = true; });
     document.getElementById('pageTitle').textContent = 'MOVE Structure Guide';
-    document.getElementById('pageSub').textContent = 'How MOVE is organised, who owns what, and how the houses work together. Updated 29 October 2026. Click any seat.';
+    document.getElementById('pageSub').textContent = 'How MOVE is organised, who owns what, and how the houses work together. Updated 3 December 2026. Click any seat.';
   } else {
-    document.getElementById('pageSub').textContent = 'Where the organisation is heading over the next year. Working draft, 29 October 2026. Click any seat.';
+    document.getElementById('pageSub').textContent = 'Where the organisation is heading over the next year. Working draft, 3 December 2026. Click any seat.';
   }
   document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => showView(t.dataset.view)));
   document.getElementById('modeToday').addEventListener('click', () => { mode = 'today'; setMode(); });
