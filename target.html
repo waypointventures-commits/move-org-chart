@@ -244,6 +244,17 @@
   .ob.d2 { width: 150px; margin-left: 28px; }
   .ob.d3 { width: 136px; margin-left: 42px; }
   .ob.d4 { width: 122px; margin-left: 56px; }
+  .chip.layer { text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--ink-2); background: transparent; }
+  .ob.exec .chip.layer { color: #fff; border-color: rgba(255,255,255,.45); }
+  .ob.dim { opacity: .22; }
+  .ob.lit { box-shadow: 0 0 0 2px var(--green); }
+  .ob.exec.lit { box-shadow: 0 0 0 2px var(--amber-line); }
+  .ocfilter { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); margin: 0 0 6px; }
+  .ocfilter .lab { font-weight: 700; margin-right: 2px; }
+  .ocfilter button b { font-weight: 700; color: var(--muted); margin-left: 3px; }
+  .ocfilter button[aria-pressed="true"] { border-color: var(--green); color: var(--green); background: var(--green-tint); }
+  .ocfilter button[aria-pressed="true"] b { color: var(--green); }
+  .ocnote { font-size: 12.5px; color: var(--ink-2); margin: 0 0 12px; max-width: 90ch; }
   .mh { font-size: 14px; margin: 18px 0 8px; }
   .bn { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; }
   .bn div.card { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13px; }
@@ -314,6 +325,8 @@
 
   <section class="view" id="view-orgchart">
     <p class="lede" id="ocLede">The same seats drawn as a tree with reporting lines. Each house stacks downward under its head; a line from the left edge of a box leads to the seats that report to it. Click any box for its card.</p>
+    <div class="ocfilter" id="ocFilter"></div>
+    <p class="ocnote" id="ocNote"></p>
     <div class="legend">
       <span><i></i> Current seat</span>
       <span><i class="new"></i> New seat</span>
@@ -1684,6 +1697,7 @@
   }
   const OC_HATS = { et: 'branch matters: the Branch Manager', bm: 'one per branch, under their Country Manager; shown under Malaysia', hoe_sg: 'line to be confirmed', hoe_my: 'second hat beside the Council', cm_my: 'also Opening Project Lead', cm_sg: 'also Opening Project Lead; four to six openings planned in 2027', cm_th: 'also Opening Project Lead', agencies: 'bought, not hired', fa: 'stays central; country books via local firms', proc: 'buys for all three countries', hoe: 'CJ continues as a company director', ir: 'second hat for Danish from Q2 or Q3 2027' };
   let ocZoom = 1;
+  let ocLayer = '';
   function renderOrgChart() {
     const oc = document.getElementById('oc'); if (!oc) return;
     const nodes = VISIBLE_SEATS.map(s => [s, placement(s)]).filter(([s, p]) => p);
@@ -1694,10 +1708,10 @@
     const box = (id, depth, extra, eyebrow) => {
       const n = byIdP[id]; const s = n.s; const p = n.p;
       const h = holderOf(s); const openHolder = /open seat|to be confirmed/i.test(h);
-      const cls = ['ob', extra || '', depth ? 'd' + Math.min(depth, 4) : '', p.whatif ? 'moved' : p.status].join(' ');
+      const cls = ['ob', extra || '', depth ? 'd' + Math.min(depth, 4) : '', p.whatif ? 'moved' : p.status, ocLayer ? (p.layer === ocLayer ? 'lit' : 'dim') : ''].join(' ');
       const hat = OC_HATS[id] ? `<span class="hat">${OC_HATS[id]}</span>` : '';
       const eb = eyebrow ? `<span class="eyebrow">${eyebrow}</span>` : '';
-      return `<button class="${cls}" data-oc="${id}" data-parent="${n.parent || ''}" type="button">${eb}<span class="r">${s.role}</span><span class="h ${openHolder ? 'open' : ''}">${h}</span>${hat}<span class="m">${statusChip(p, s)}</span></button>`;
+      return `<button class="${cls}" data-oc="${id}" data-parent="${n.parent || ''}" type="button">${eb}<span class="r">${s.role}</span><span class="h ${openHolder ? 'open' : ''}">${h}</span>${hat}<span class="m">${statusChip(p, s)}<span class="chip layer">${layerName(p.layer)}</span></span></button>`;
     };
     const stack = (id, depth) => byIdP[id].kids.map(k => box(k, depth) + stack(k, depth + 1)).join('');
     const cooKids = (byIdP.coo ? byIdP.coo.kids : []).slice();
@@ -1709,9 +1723,13 @@
     html += `<div class="ocrow">${box('coo', 0, 'exec')}</div>`;
     html += '<div class="occols">';
     heads.forEach(k => { const hs = HOUSES.find(h => h.id === byIdP[k].p.house); html += `<div class="occol">${box(k, 0, 'head', hs ? hs.name : '')}${stack(k, 1)}</div>`; });
-    if (directs.length) html += `<div class="occol"><div class="ob group" data-oc="coo-directs"><span class="eyebrow">Reports to the COO</span><span class="r">Direct seats</span><span class="h">Serve every house; no single house owns them</span></div>${directs.map(k => box(k, 1) + stack(k, 2)).join('')}</div>`;
+    if (directs.length) html += `<div class="occol"><div class="ob group${ocLayer ? ' dim' : ''}" data-oc="coo-directs"><span class="eyebrow">Reports to the COO</span><span class="r">Direct seats</span><span class="h">Serve every house; no single house owns them</span></div>${directs.map(k => box(k, 1) + stack(k, 2)).join('')}</div>`;
     html += '</div></div><svg class="oclines" id="ocLines"></svg>';
     oc.innerHTML = html;
+    const counts = {}; nodes.forEach(([s, p]) => { counts[p.layer] = (counts[p.layer] || 0) + 1; });
+    document.getElementById('ocFilter').innerHTML = '<span class="lab">Layer</span>' + [{ id: '', name: 'All' }].concat(LAYERS).map(l => `<button class="btn small" type="button" data-oclayer="${l.id}" aria-pressed="${ocLayer === l.id}">${l.name}${l.id ? `<b>${counts[l.id] || 0}</b>` : ''}</button>`).join('');
+    const curLayer = LAYERS.find(l => l.id === ocLayer);
+    document.getElementById('ocNote').textContent = curLayer ? `${curLayer.name}: ${curLayer.sub}` : 'Every box shows its layer: how far the seat\'s work reaches. Pick a layer to light up its seats and fade the rest.';
     document.getElementById('ocScale').style.transform = `scale(${ocZoom})`;
     document.getElementById('ocScale').style.width = ocZoom < 1 ? (100 / ocZoom) + '%' : '';
     requestAnimationFrame(drawOrgLines);
@@ -1749,6 +1767,7 @@
   window.addEventListener('resize', () => { if (document.getElementById('view-orgchart').classList.contains('active')) drawOrgLines(); });
   document.addEventListener('click', e => {
     const zb = e.target.closest('[data-zoom]'); if (zb) { ocZoom = parseFloat(zb.dataset.zoom); renderOrgChart(); return; }
+    const lb = e.target.closest('[data-oclayer]'); if (lb) { ocLayer = lb.dataset.oclayer; renderOrgChart(); return; }
     const ob = e.target.closest('.ob'); if (ob && !ob.classList.contains('group')) { openSeat(ob.dataset.oc); setTimeout(drawOrgLines, 0); }
   });
 
